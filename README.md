@@ -19,7 +19,7 @@ New guides are added here as they're published. For product documentation, see [
 
 ## Guides
 
-_Coming soon._
+- [Run your ComfyUI workflows on a rented GPU](comfyui/): install the Ukiyo GPU extension, rent from inside ComfyUI, and run image and video workflows with your own custom nodes and models. About 20 minutes and $0.20.
 
 <!-- Add one line per guide, newest first:
 - [Guide title](folder-name/): one-sentence summary.
@@ -36,6 +36,7 @@ folder-name/
 ## Get started
 
 - [Ukiyo CLI](https://github.com/ukiyocompute/ukiyo-cli): rent a GPU from your terminal
+- [Ukiyo GPU for ComfyUI](https://github.com/ukiyocompute/ukiyo-comfyui): rent a GPU from inside ComfyUI
 - [Ukiyo MCP server](https://github.com/ukiyocompute/ukiyo-mcp) · [Agent skill](https://github.com/ukiyocompute/ukiyo-skill) · [API](https://github.com/ukiyocompute/ukiyo-api)
 - [Live GPU prices](https://u-kiyo.ai/gpu/)
 
