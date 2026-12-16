@@ -14,6 +14,8 @@ Paste this command into your terminal or ask your OpenCode agent to run it for y
 
 `npx skills add ukiyocompute/ukiyo-skill -a opencode`
 
+[Run a CUDA training example](WALKTHROUGH.md)
+
 ## What can I do with Ukiyo?
 
 - Train and fine-tune AI models.

@@ -19,6 +19,8 @@ New guides are added here as they're published. For product documentation, see [
 
 ## Guides
 
+- [Rent GPUs with Ukiyo in OpenClaw](openclaw/)
+- [Rent GPUs with Ukiyo in Hermes Agent](hermes/)
 - [Rent GPUs with Ukiyo in OpenCode](opencode/) — Train models, run Llama and generate videos through your agent.
 - [Run your ComfyUI workflows on a rented GPU](comfyui/): install the Ukiyo GPU extension, rent from inside ComfyUI, and run image and video workflows with your own custom nodes and models. About 20 minutes and $0.20.
 
